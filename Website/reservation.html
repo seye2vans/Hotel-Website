@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"  media="screen and (max-width:768px)"  href="mobel.css">
+    <!-- <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'> -->
+    <!-- <script src="bookingpage.js" type="module"></script> -->
+
+
+</head>
+<body>
+    <header>
+          <nav id="navbar" >
+            <div class="container"> 
+                <h1 class="logo"><a href="index.html">Book A Room With US </a></h1>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a  href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <!-- <li><a class="current" href="reservation.html">Reservation</a></li> -->
+                </ul> 
+            </div>
+           
+        </nav>
+        <!-- <nav id="reservation-navbar" >
+            <div class="container">
+                <h1>Book a Room with Us Today</h1> 
+            </div>
+        </nav> -->
+    </header>
+    <main>
+        <div id="reservation-main">
+            <ul id="buttons">
+                <li id="standard-rooms"><a href="#">STANDARD ROOMS</a></li>
+                <li id="presidential-suites"><a href="#">PRESIDENTIAL SUITES</a></li>
+
+            </ul>
+        </div>
+        
+        <div id="reservation-test"> 
+            <form id="reservation-form">
+                <h4><span id="price"></span></h4>
+                <label for="first-name">Firstname</label>
+                <input type="text" id="first-name" placeholder="Firstname">
+                <label for="last-name">Lastname</label>
+                <input type="text" id="last-name" placeholder="Lastname">
+                <label  for="email-address">Email Address</label>
+                <input type="email" id="email-address" placeholder="seyewells06@gmail.com">
+                <label for="room-number">Room Number</label><a href=""></a>
+                <select name="room-number" id="room-number" required>
+                    <!-- <option value="100" id="standard">100</option>
+                    <option value="101" id="standard">101</option>
+                    <option value="102" id="standard">102</option>
+                    <option value="103" id="standard">103</option>
+                    <option value="104" id="standard">104</option>
+                    <option value="105" id="presidential">105</option>
+                    <option value="106" id="presidential">106</option>
+                    <option value="107" id="presidential">107</option>
+                    <option value="108" id="presidential">108</option>
+                    <option value="109" id="presidential">109</option> -->
+                </select>
+
+                <button id="submit">Submit</button>
+                <span id="finalspan"></span>
+            </form>
+
+        </div>
+        <script src="app.js"></script>
+    </main>
+    <footer id="main-footer">
+        <p>Hotel LBT &copy; 2024</p>
+
+    </footer>
+</body>
+</html>
